@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP 5</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>
+      TODOLIST
+    </h1>
+    <button id="deletePersonnalTodos">
+      Supprimer les tâches personnelles
+    </button>
+  </header>
+  <section>
+    <form id="todoForm">
+      <label for="todo">
+        Nouvelle tâche
+      </label>
+      <input type="text" name="todo" id="todo" required/>
+      <button type="submit">Ajouter</button>
+    </form>
+  </section>
+  <section>
+    <h2>Tâches en cours</h2>
+  <ul id="todo-list"></ul>
+  </section>
+  <section>
+    <h2>Tâches terminées</h2>
+  <ul id="todo-done"></ul>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
